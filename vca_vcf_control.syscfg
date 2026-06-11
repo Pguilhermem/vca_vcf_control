@@ -21,5 +21,6 @@ dac1.dacBase          = "DACB_BASE";
 dac1.referenceVoltage = "DAC_REF_ADC_VREFHI";
 dac1.$name            = "VCF";
 
-dac2.$name   = "VCA";
-dac2.dacBase = "DACC_BASE";
+dac2.$name            = "VCA";
+dac2.referenceVoltage = "DAC_REF_ADC_VREFHI";
+dac2.enableOutput     = true;
